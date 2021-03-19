@@ -1,6 +1,9 @@
 When mapping tables, we need a way to create incremental ids and use these values in other tables.
 
-And it is very simple:
+And it is very simple.
+Check this [example](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/2-id-on-other-table.ts), or you can see below:
+
+
 ```typescript
 const autoIncrement = new AutoIncrement();
 
