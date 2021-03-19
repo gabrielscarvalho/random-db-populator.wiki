@@ -10,13 +10,15 @@ When we do this:
 ```typescript
  .addColumn('name', 'string', Random.FirstName());
 ```
+
 It can be converted to: 
-- give me a name 
-- `value-generator`: Robert!
-- Ok, make this string ready to be inserted into a query:
-- `parser` "Robert"
-- Now create the query
-- `PostgresDatabase`: 'INSERT INTO your_table (name) VALUES ("Robert")'
+
+> - give me a name 
+> - `value-generator`: Robert!
+> - Ok, make this string ready to be inserted into a query:
+> - `parser` "Robert"
+> - Now create the query
+> - `PostgresDatabase`: `INSERT INTO your_table (name) VALUES ("Robert");`
 
 
 
