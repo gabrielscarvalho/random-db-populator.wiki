@@ -8,17 +8,20 @@ Every table's column has 3 required info:
 
 When we do this:
 ```typescript
- .addColumn('name', 'string', Random.FirstName());
+   db.addTable('users')
+      .addColumn('name', 'string', Random.FirstName())
+      .addColumn('surname', 'string', Random.LastName());
+   db.insert('users', { surname: 'Doe' })
 ```
 
-It can be converted to: 
+It is this 
 
-> - give me a name 
+> - give me a name
 > - `value-generator`: Robert!
 > - Ok, make this string ready to be inserted into a query:
-> - `parser` "Robert"
-> - Now create the query
-> - `PostgresDatabase`: `INSERT INTO your_table (name) VALUES ("Robert");`
+> - `parser`: "Robert"
+> - Now create the query, but with surname: `Doe`
+> - `PostgresDatabase`: `INSERT INTO users (name, surname) VALUES ("Robert", "Doe");`
 
 
 
