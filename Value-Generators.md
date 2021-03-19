@@ -1,6 +1,3 @@
-
-# Value Generators
-
 Value generator are **pure functions** that **return random value** everytime they are executed.
 
 ## Topics 
