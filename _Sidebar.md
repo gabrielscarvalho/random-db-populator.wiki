@@ -2,3 +2,4 @@
 * [Concepts](https://github.com/gabrielscarvalho/random-db-populator/wiki/concepts)
 * * [Parsers](https://github.com/gabrielscarvalho/random-db-populator/wiki/Parsers)
 * * [Value Generators](https://github.com/gabrielscarvalho/random-db-populator/wiki/Value-Generators)
+* * [Primary & Foreign Keys](https://github.com/gabrielscarvalho/random-db-populator/wiki/Primary-and-Foreign-Keys)
