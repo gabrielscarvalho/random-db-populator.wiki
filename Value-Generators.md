@@ -41,15 +41,15 @@ const valueGenerator = Random.FirstName();
 database.addColumn("column_name", "string", valueGenerator);
 ```
 
-## Which are the available ValueGenerators ?
+## Which are the available ValueGenerators?
 
 You have 5 default generators:
 
-* AutoIncrement: Useful for incremental ids
-* LastValue: Useful to retrieve values from other tables (like foreign keys)
-* Random: A lot of functions that will give you like random names, numbers.
-* Date: Useful for creating random dates
-* Fixed: When you just want to return a fixed value.
+* `AutoIncrement`: Useful for incremental ids
+* `LastValue`: Useful to retrieve values from other tables (like foreign keys)
+* `Random`: A lot of functions that will give you random names, numbers.
+* `Date`: Useful for creating random dates
+* `Fixed`: When you just want to return a fixed value.
 
 
 ### AutoIncrement
