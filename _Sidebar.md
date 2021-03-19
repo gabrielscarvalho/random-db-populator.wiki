@@ -3,3 +3,4 @@
 * * [Parsers](https://github.com/gabrielscarvalho/random-db-populator/wiki/Parsers)
 * * [Value Generators](https://github.com/gabrielscarvalho/random-db-populator/wiki/Value-Generators)
 * * [Primary & Foreign Keys](https://github.com/gabrielscarvalho/random-db-populator/wiki/Primary-and-Foreign-Keys)
+* * [Create more consistent data](https://github.com/gabrielscarvalho/random-db-populator/wiki/Create-more-realistic-data)
