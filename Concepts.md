@@ -20,27 +20,3 @@ This is the flow that is happening:
 > - `string parser`: "Robert"
 > - Now create the query, but with surname: `Doe`
 > - `PostgresDatabase`: `INSERT INTO users (name, surname) VALUES ("Robert", "Doe");`
-
-
-
-
-
-
-Here you can see the table being created:
-
-```typescript
-import { PostgresDatabase, MySQLDatabase } from 'random-db-populator/dist/index';
-
-const database = new PostgresDatabase();
-
-database.addTable("t_user")
-  //.addColumn(name, parser, value_generator)
-  .addColumn('name', 'string', Random.FirstName());
-
-
-database.insert("t_user", { name: "Gabriel"});
-
-console.log(database.toSQL().join('\n');
-console.log(database.rollback().join('\n');
-
-```
