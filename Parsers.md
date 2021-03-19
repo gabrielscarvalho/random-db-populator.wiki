@@ -11,7 +11,7 @@ Parsers are **previous registered functions** with an **unique name** which will
 
 
 ## What is that?
-Parsers are **previous registered functions** with an **unique name** which will format a value to a query valid value.
+Parsers are **previous registered functions** with an **unique name** which will format a value to a **string query valid value**.
 
 
 ```typescript
@@ -27,7 +27,7 @@ console.log(`Raw value [${rawValue.toISOString()}] when it is converted to [${pa
 
 ```
 
-## Where should I use it ?
+## Where should I use it?
 
 Parser is the second parameter when you add a new column:
 
