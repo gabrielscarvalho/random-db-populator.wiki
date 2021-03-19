@@ -1,0 +1,41 @@
+# The Concepts
+
+Every table's column has 3 required info:
+
+- `name`: the unique name of the column.
+- `value generator`: a way to generate random values every time it is called
+- `parser`: how should this generated value be treated in order to transform it into a valid query?
+
+When we do this:
+```typescript
+ .addColumn('name', 'string', Random.FirstName());
+```
+It can be converted to: 
+- give me a name 
+- `value-generator`: Robert!
+- Ok, make this string ready to be inserted into a query:
+- `parser` "Robert"
+- Now create the query
+- `PostgresDatabase`: 'INSERT INTO your_table (name) VALUES ("Robert")'
+
+
+
+
+Here you can see the table being created:
+
+```typescript
+import { PostgresDatabase, MySQLDatabase } from 'random-db-populator/dist/index';
+
+const database = new PostgresDatabase();
+
+database.addTable("t_user")
+  //.addColumn(name, parser, value_generator)
+  .addColumn('name', 'string', Random.FirstName());
+
+
+database.insert("t_user", { name: "Gabriel"});
+
+console.log(database.toSQL().join('\n');
+console.log(database.rollback().join('\n');
+
+```
