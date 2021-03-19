@@ -20,13 +20,13 @@ database.addTable('address')
 
 **Result**
 
->> INSERT INTO "user" ("id") VALUES (101);
->> INSERT INTO "address" ("id", "user_id") VALUES (202, 101);
->> INSERT INTO "user" ("id") VALUES (102);
->> INSERT INTO "address" ("id", "user_id") VALUES (204, 101);
->> /*  --- ROLLBACK */ 
->> DELETE FROM "address" WHERE "id"=204;
->> DELETE FROM "user" WHERE "id"=102;
->> DELETE FROM "address" WHERE "id"=202;
->> DELETE FROM "user" WHERE "id"=101;
+> INSERT INTO "user" ("id") VALUES (101);
+> INSERT INTO "address" ("id", "user_id") VALUES (202, 101);
+> INSERT INTO "user" ("id") VALUES (102);
+> INSERT INTO "address" ("id", "user_id") VALUES (204, 101);
+> /*  --- ROLLBACK */ 
+> DELETE FROM "address" WHERE "id"=204;
+> DELETE FROM "user" WHERE "id"=102;
+> DELETE FROM "address" WHERE "id"=202;
+> DELETE FROM "user" WHERE "id"=101;
 
