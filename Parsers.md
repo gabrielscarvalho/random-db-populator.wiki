@@ -1,5 +1,3 @@
-# Parsers
-
 Parsers are **previous registered functions** with an **unique name** which will format a value to a **string query valid value**.
 
 
