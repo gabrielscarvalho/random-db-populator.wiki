@@ -49,15 +49,15 @@ database.printParsers();
 
 |**type**| **description**| **Raw Value** | **Parsed String Value**|
 |--|--|--|--|
-|string| Parse as simple string|John|"John"|
+|string| Parse as simple string|"John"|"'John'"|
 |number| Parse float numbers with decimal precision: 2| 2.231041|"2.32"|
-|int| Parse number to int| 1.4012312| 1|
-|date| Parse date to format: "YYYY-MM-DD"| `new Date()`| "2020-03-12"|
-|datetime| Parse date to format: "YYYY-MM-DD hh:mm:ss"|`new Date()`| "2020-03-12 10:20:30"|
+|int| Parse number to int| 1.4012312| "1"|
+|date| Parse date to format: "YYYY-MM-DD"| `new Date()`| "'2020-03-12'"|
+|datetime| Parse date to format: "YYYY-MM-DD hh:mm:ss"|`new Date()`| "'2020-03-12 10:20:30'"|
 |raw| Will not parse. The received value will be used directly on the query. You can use this type to send functions, for example.| NOW() | "NOW()"|
 |boolean| Parses values to boolean.| true | "true"|
 
-## How do I create a new one or update an existing ?
+## How do I create a new one or update an existing one?
 
 This example will explain how to create: [javascript](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios/3-new-parser.js) or [typescript](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/3-new-parser.ts)
 
