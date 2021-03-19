@@ -1,5 +1,3 @@
-# The Concepts
-
 Every table's column has 3 required info:
 
 - `name`: the unique name of the column.
