@@ -16,8 +16,8 @@ This is the flow that is happening:
 
 > - give me a name
 > - `value-generator`: Robert
-> - Ok, make this string ready to be inserted into a query:
-> - `parser`: "Robert"
+> - Ok, whoever knows how to deal with `string`, please format it to a valid query format.
+> - `string parser`: "Robert"
 > - Now create the query, but with surname: `Doe`
 > - `PostgresDatabase`: `INSERT INTO users (name, surname) VALUES ("Robert", "Doe");`
 
