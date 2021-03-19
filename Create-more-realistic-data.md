@@ -15,4 +15,12 @@ If we just use random data, it will not be realistic. That's why we can **modify
 * Making manual changes to results.
 
 ## Creating `afterGenerateData`
+Check this [example](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/4-make-data-more-realistic.ts)
+You create a function that allows you to edit the object after the data is generated. Use this function for editing internal values of this result.
+
+## Making manual changes to objects.
+Check this [example](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/5-make-data-more-realistic-othe-tables.ts). You can see how items affect the total price.
+
+
+
 
