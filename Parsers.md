@@ -47,15 +47,15 @@ database.printParsers();
 
 ### Currently, we have:
 
-|**type**| **description**|
-|--|--|
-|string| Parse as simple string|
-|number| Parse number to number with precision: 2|
-|int| Parse number to int|
-|date| Parse date to format: "YYYY-MM-DD"|
-|datetime| Parse date to format: "YYYY-MM-DD hh:mm:ss"|
-|raw| Will not parse. The received value will be used directly on the query. You can use this type to send functions, like NOW()|
-|boolean| Parses values to boolean.|
+|**type**| **description**| **Raw Value** | **Parsed String Value**|
+|--|--|--|--|
+|string| Parse as simple string|John|"John"|
+|number| Parse float numbers with decimal precision: 2| 2.231041|"2.32"|
+|int| Parse number to int| 1.4012312| 1|
+|date| Parse date to format: "YYYY-MM-DD"| `new Date()`| "2020-03-12"|
+|datetime| Parse date to format: "YYYY-MM-DD hh:mm:ss"|`new Date()`| "2020-03-12 10:20:30"|
+|raw| Will not parse. The received value will be used directly on the query. You can use this type to send functions, for example.| NOW() | "NOW()"|
+|boolean| Parses values to boolean.| true | "true"|
 
 ## How do I create a new one or update an existing ?
 
