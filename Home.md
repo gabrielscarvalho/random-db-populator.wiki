@@ -1,5 +1,3 @@
-# Random-db-populator
-
 Make it easier to populate your **PostgreSQL** and **MySQL** test environments, creating inserts with **consistent random data**. With clear language, you can focus on **what makes your scenario unique**.
 
 **Example**: insert an **inactive** user which name is **John**. John must have **2 addresses**. For all other params, I accept a random (but still valid) value.
