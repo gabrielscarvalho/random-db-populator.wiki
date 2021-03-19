@@ -1,5 +1,9 @@
 Copy the impl of [PostgresDatabase](https://github.com/gabrielscarvalho/random-db-populator/blob/master/src/impl/PostgresDatabase.ts) and change all the methods :)
 
+A real example:
+* [Creating new Database](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/8-create-my-database.ts)
+* [Using new database](https://github.com/gabrielscarvalho/random-db-populator-example/blob/master/scenarios-ts/8.1-my-database-usage.ts)
+
 
 ## Explaining structure
 
