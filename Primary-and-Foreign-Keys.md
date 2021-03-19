@@ -2,6 +2,7 @@ When mapping tables, we need a way to create incremental ids and use these value
 
 And it is very simple:
 ```typescript
+const autoIncrement = new AutoIncrement();
 
 autoIncrement
   .initialId('user.id', 100) // Here we are saying that the initial id willb e 101.
@@ -17,6 +18,20 @@ database.addTable('address')
   .addColumn('user_id', 'int', LastValue(tUser.getColumn('id'))) // notice here that we are capturing the id of previous user!
   .setUniqueKeys('id');
 ```
+
+Using the values:
+```typescript
+database.insert('user');
+database.insert('address', {});
+
+database.insert('user');
+database.insert('address', {});
+
+
+console.log(database.toSQL().join('\n'));
+console.log(database.rollback().join('\n'));
+```
+
 
 **Result**
 ```sql
