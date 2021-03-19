@@ -14,14 +14,16 @@ When we do this:
    db.insert('users', { surname: 'Doe' })
 ```
 
-It is this 
+This is the flow that is happening:
 
 > - give me a name
-> - `value-generator`: Robert!
+> - `value-generator`: Robert
 > - Ok, make this string ready to be inserted into a query:
 > - `parser`: "Robert"
 > - Now create the query, but with surname: `Doe`
 > - `PostgresDatabase`: `INSERT INTO users (name, surname) VALUES ("Robert", "Doe");`
+
+
 
 
 
