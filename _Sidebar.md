@@ -4,6 +4,7 @@
 * * [Value Generators](https://github.com/gabrielscarvalho/random-db-populator/wiki/Value-Generators)
 * * [Primary & Foreign Keys](https://github.com/gabrielscarvalho/random-db-populator/wiki/Primary-and-Foreign-Keys)
 * * [Rollback](https://github.com/gabrielscarvalho/random-db-populator/wiki/Rollback)
+* * [Generating & Editing Data](https://github.com/gabrielscarvalho/random-db-populator/wiki/Generating-Data)
 * [Create new Database](https://github.com/gabrielscarvalho/random-db-populator/wiki/Creating-new-Database)
 * [Create more consistent data](https://github.com/gabrielscarvalho/random-db-populator/wiki/Create-more-realistic-data)
 * [Download Example](https://github.com/gabrielscarvalho/random-db-populator/wiki/Example)
